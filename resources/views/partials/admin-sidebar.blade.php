@@ -17,6 +17,8 @@
     <li><a href="{{ route('booking-data.index') }}" class="{{ request()->routeIs('booking-data.*') ? 'active' : '' }}"><span class="nav-icon"><i class="bi bi-database"></i></span>Booking Data</a></li>
     <li><a href="{{ route('laporan-keuangan.index') }}" class="{{ request()->routeIs('laporan-keuangan.*') ? 'active' : '' }}"><span class="nav-icon"><i class="bi bi-bar-chart"></i></span>Laporan Keuangan</a></li>
     <li><a href="{{ route('laporan-mobil.index') }}" class="{{ request()->routeIs('laporan-mobil.*') ? 'active' : '' }}"><span class="nav-icon"><i class="bi bi-file-earmark-bar-graph"></i></span>Laporan Mobil</a></li>
+    <li><a href="{{ route('laporan-negara.index') }}" class="{{ request()->routeIs('laporan-negara.*') ? 'active' : '' }}"><span class="nav-icon"><i class="bi bi-globe2"></i></span>Statistik Negara</a></li>
+    <li><a href="{{ route('laporan-sumber.index') }}" class="{{ request()->routeIs('laporan-sumber.*') ? 'active' : '' }}"><span class="nav-icon"><i class="bi bi-megaphone"></i></span>Statistik Sumber</a></li>
     <li><a href="{{ route('vehicles.index') }}" class="{{ request()->routeIs('vehicles.*') ? 'active' : '' }}"><span class="nav-icon"><i class="bi bi-car-front"></i></span>Manage Vehicles</a></li>
     <li><a href="{{ route('mitras.index') }}" class="{{ request()->routeIs('mitras.*') ? 'active' : '' }}"><span class="nav-icon"><i class="bi bi-people"></i></span>Manage Mitras</a></li>
     <li><a href="{{ route('services.index') }}" class="{{ request()->routeIs('services.*') ? 'active' : '' }}"><span class="nav-icon"><i class="bi bi-tools"></i></span>Manage Services</a></li>

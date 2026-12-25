@@ -29,6 +29,8 @@ use App\Http\Controllers\BookingDataController;
 use App\Http\Controllers\TermsController;
 use App\Http\Controllers\LaporanKeuanganController;
 use App\Http\Controllers\LaporanMobilController;
+use App\Http\Controllers\LaporanNegaraController;
+use App\Http\Controllers\LaporanSumberController;
 use App\Http\Controllers\SpjManualController;
 
 Route::redirect('/', '/booking');
@@ -161,6 +163,8 @@ Route::middleware(['auth', 'role:super_admin'])->group(function () {
     Route::get('/booking-data', [BookingDataController::class, 'index'])->name('booking-data.index');
     Route::get('/laporan-keuangan', [LaporanKeuanganController::class, 'index'])->name('laporan-keuangan.index');
     Route::get('/laporan-mobil', [LaporanMobilController::class, 'index'])->name('laporan-mobil.index');
+    Route::get('/laporan-negara', [LaporanNegaraController::class, 'index'])->name('laporan-negara.index');
+    Route::get('/laporan-sumber', [LaporanSumberController::class, 'index'])->name('laporan-sumber.index');
     Route::post('/laporan-keuangan/sync', [LaporanKeuanganController::class, 'syncToSheet'])->name('laporan-keuangan.sync');
     Route::put('/bookings/{id}/pendapatan', [LaporanKeuanganController::class, 'updatePendapatan'])->name('bookings.pendapatan.update');
     Route::put('/laporan-keuangan/pajak', [LaporanKeuanganController::class, 'updatePajak'])->name('laporan-keuangan.pajak.update');
